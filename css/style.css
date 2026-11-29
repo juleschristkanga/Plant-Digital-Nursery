@@ -1,0 +1,16 @@
+
+body{
+ background-color: rgb(255, 255, 255);
+ color: aquamarine;
+}
+.banniere{
+padding: 100px 0;
+background: url('../images/Banniere.png');
+background-size: cover;
+background-position: center;
+width: 100%;
+height: 200px;
+border-bottom-left-radius: 20px;
+border-bottom-right-radius: 20px;
+}
+
