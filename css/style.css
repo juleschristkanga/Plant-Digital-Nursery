@@ -47,3 +47,30 @@ border-bottom-right-radius: 20px;
     background-color: #28A81B;
     color: aliceblue;
 }
+
+.animation{
+    
+ background-color: #28A81B;
+    color: aliceblue;
+}
+.animation:hover {
+    animation: heartbeat 0.8s
+    infinite;
+}
+@keyframes heartbeat{
+    0% {
+        transform: scale(1);
+    }
+    25% {
+        transform: scale(1.08);;
+    }
+    40% {
+        transform: scale(1);
+    }
+    60%{
+        transform: scale(1.08);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
