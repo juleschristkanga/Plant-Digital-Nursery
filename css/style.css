@@ -42,3 +42,8 @@ border-bottom-right-radius: 20px;
     border-top-right-radius: 15px;
     flex-wrap: wrap;
 }
+.etape p{
+
+    background-color: #28A81B;
+    color: aliceblue;
+}
