@@ -65,6 +65,14 @@ border-bottom-right-radius: 20px;
      animation: heartbeat 0.8s
     infinite;
 }
+.annime{
+     background-color: #28A81B;
+    color: aliceblue;
+}
+.annime:hover{
+      animation: heartbeat 0.8s
+    infinite;
+}
 
 @keyframes heartbeat{
     0% {
