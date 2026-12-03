@@ -22,10 +22,13 @@
     background-color: #7ba577;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
-    color: aliceblue;
 
 
 
+}
+.nav a {
+    text-decoration: none;
+    color: #ffffff;
 }
 
 .etape {
@@ -113,3 +116,7 @@ margin-top: 10px;
     }
 }
 
+.description{
+    display: flex;
+    flex-direction: row;
+}
