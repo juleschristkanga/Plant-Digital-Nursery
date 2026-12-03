@@ -19,7 +19,7 @@
     flex-direction: row;
     padding: 10px;
     padding-left: 700px;
-    background-color: #28A81B;
+    background-color: #7ba577;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
     color: aliceblue;
@@ -47,13 +47,24 @@
 
 .etape p {
 
-    background-color: #28A81B;
+    background-color: #7ba577;
     color: aliceblue;
 }
 
+
+.video{
+display: flex;
+flex-direction: row;
+object-fit: cover;
+width: 800px;
+height: 600px;
+margin-top: 10px;
+
+
+}
 .animation {
 
-    background-color: #28A81B;
+    background-color: #7ba577;
     color: aliceblue;
 }
 
@@ -62,7 +73,7 @@
 }
 
 .batement {
-    background-color: #28A81B;
+    background-color: #7ba577;
     color: aliceblue;
 }
 
@@ -71,7 +82,7 @@
 }
 
 .annime {
-    background-color: #28A81B;
+    background-color: #7ba577;
     color: aliceblue;
 }
 
@@ -102,12 +113,3 @@
     }
 }
 
-video-bg {
-   display: flex;
-   flex-direction: row;
-   object-fit: cover;
-   margin-bottom: 30px;
-   z-index: 0;
-   transition: transform 0.8s ease;
-
-}
