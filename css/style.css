@@ -1,6 +1,10 @@
 .logo {
     display: flex;
-    height: 40px;
+    height: 50px;
+    width: 100px;
+   align-items: start;
+
+   
 }
 
 .banniere {
@@ -17,19 +21,18 @@
     display: flex;
     gap: 40px;
     flex-direction: row;
-    padding: 20px;
-    padding-left: 700px;
-    background-color: #7ba577;
+    padding: 10px;
+    padding-left: 200px;
+    background-color: #e4ebe4;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
     size: 30px;
-
-
+    border: 2px solid  #237c4a;
 
 }
 .nav a {
     text-decoration: none;
-    color: #ffffff;
+    color: #237c4a;
 }
 
 .etape {
@@ -51,16 +54,17 @@
 
 .etape p {
 
-    background-color: #7ba577;
-    color: aliceblue;
+    background-color: #878c87;
+    color: #ffffff;
 }
 .bloc {
     display: flex;
     background-color: #878c87;
     text-align: justify;
     margin-top: 10px;
+    padding-left: 100px;
    align-content: center;
-    gap: 30px;
+    gap: 50px;
 }
 .section-bloc {
     text-align: justify;
@@ -82,7 +86,7 @@ margin-top: 10px;
 }
 .animation {
 
-    background-color: #7ba577;
+    background-color: #878c87;
     color: aliceblue;
 }
 
@@ -91,7 +95,7 @@ margin-top: 10px;
 }
 
 .batement {
-    background-color: #7ba577;
+    background-color: #878c87;
     color: aliceblue;
 }
 
@@ -100,7 +104,7 @@ margin-top: 10px;
 }
 
 .annime {
-    background-color: #7ba577;
+    background-color: #878c87;
     color: aliceblue;
 }
 
