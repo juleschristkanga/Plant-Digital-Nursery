@@ -23,16 +23,19 @@
     flex-direction: row;
     padding: 10px;
     padding-left: 200px;
-    background-color: #e4ebe4;
+    background-color: #174d32;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
     size: 30px;
-    border: 2px solid  #237c4a;
 
 }
+.nav :hover{
+    transform: scaleX(1.1);
+}
+
 .nav a {
     text-decoration: none;
-    color: #237c4a;
+    color: #ffffff;
 }
 
 .etape {
@@ -54,7 +57,7 @@
 
 .etape p {
 
-    background-color: #878c87;
+    background-color: #174d32;
     color: #ffffff;
 }
 .bloc {
@@ -86,7 +89,7 @@ margin-top: 10px;
 }
 .animation {
 
-    background-color: #878c87;
+    background-color:#174d32;
     color: aliceblue;
 }
 
@@ -95,8 +98,8 @@ margin-top: 10px;
 }
 
 .batement {
-    background-color: #878c87;
-    color: aliceblue;
+    background-color: #174d32;
+    color:#ffffff;
 }
 
 .batement:hover {
@@ -104,7 +107,7 @@ margin-top: 10px;
 }
 
 .annime {
-    background-color: #878c87;
+    background-color:#174d32;
     color: aliceblue;
 }
 
