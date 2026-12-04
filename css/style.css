@@ -43,7 +43,7 @@
     flex-direction: row;
     justify-content: center;
     gap: 30px;
-    margin-top: 10px;
+    margin-top: 40px;
 }
 
 .etape img {
@@ -57,12 +57,14 @@
 
 .etape p {
 
-    background-color: #174d32;
-    color: #ffffff;
+    background-color: #eaf3e5;
+    color: #000000;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 .bloc {
     display: flex;
-    background-color: #878c87;
+    background-color: #eaf3e5;
     text-align: justify;
     margin-top: 10px;
     padding-left: 100px;
@@ -71,12 +73,12 @@
 }
 .section-bloc {
     text-align: justify;
-    color: #ffffff;
+    color: #000000;
 }
 
 .section-para{
      text-align: center;
-    color: #ffffff;
+    color: #000000;
 }
 .video{
 display: flex;
@@ -89,7 +91,7 @@ margin-top: 10px;
 }
 .animation {
 
-    background-color:#174d32;
+    background-color:#eaf3e5;
     color: aliceblue;
 }
 
@@ -98,7 +100,7 @@ margin-top: 10px;
 }
 
 .batement {
-    background-color: #174d32;
+    background-color: #eaf3e5;
     color:#ffffff;
 }
 
@@ -107,7 +109,7 @@ margin-top: 10px;
 }
 
 .annime {
-    background-color:#174d32;
+    background-color:#eaf3e5;
     color: aliceblue;
 }
 
@@ -172,7 +174,8 @@ padding: 76px;
 .page-navigation {
     display: flex;
     flex-direction: row;
-    gap: 900px;
+    gap: 800px;
+    font-size: 1.3rem;
 }
 
 .site-footer{
@@ -204,6 +207,12 @@ padding: 76px;
     height: 40px;
 }
 
+.preparation-video{
+    display: flex;
+    background-color: #878c87;
+    margin-top: 10px;
+    padding-left: 50px;
+}
 
 
 
