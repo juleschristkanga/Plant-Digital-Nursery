@@ -6,11 +6,11 @@ let niveauTaille = 0;
     document.body.dataset.taille = niveauTaille ;
   }
 
-  boutonAgrandir.addEventListener("click", function (){
+  boutonAgrandir.addEventListener("click", function () {
       niveauTaille = Math.min(2, niveauTaille + 1);
       AppliquerTaille();
-  })
-boutonDiminuer.addEventListener("click", function (){
+  }); 
+boutonDiminuer.addEventListener("click", function () {
     niveauTaille = Math.max(-1, niveauTaille - 1);
       AppliquerTaille();
-})
+});
