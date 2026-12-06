@@ -254,3 +254,35 @@ padding-right: 20px;
     padding-left: 400px;
     padding-right: 50px;
 }
+
+/* ===== BOUTONS ===== */
+.bouton {
+  padding: 0.6rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background-color:rgb(222, 60, 20);
+  border: 0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  color: #174d37;
+}
+
+/* ===== BARRE D'OUTILS ===== */
+.outils {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: end;
+  margin-bottom: 1rem;
+  padding-left: 15rem;
+  border-radius: 0.5rem;
+}
+
+.bouton[aria-pressed="true"] {
+  color: #fff;
+   background-color:rgb(222, 60, 20);
+}
