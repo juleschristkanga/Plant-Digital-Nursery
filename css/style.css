@@ -73,8 +73,7 @@
 
     background-color: #eaf3e5;
     color: #000000;
-    padding-left: 10px;
-    padding-right: 10px;
+    align-items: center;
     padding-top: 60px;
 }
 .bloc {
@@ -221,5 +220,11 @@ padding: 76px;
     padding-left: 50px;
 }
 
+.prepa-text{
+    background-color: #eaf3e5;
+    color: #000000;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 60px;
 
-
+}
