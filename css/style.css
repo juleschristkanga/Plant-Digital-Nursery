@@ -83,9 +83,9 @@
     margin-top: 40px;
     padding-left: 100px;
     align-content: center;
-    gap: 50px;
+   gap: 50px;
     padding-bottom: 10px;
-    
+
 }
 .section-bloc {
     text-align: justify;
@@ -105,6 +105,7 @@ height: 300px;
 margin-top: 10px;
 
 }
+
 .animation {
 
     background-color:#eaf3e5;
@@ -227,4 +228,21 @@ padding: 76px;
     padding-right: 10px;
     padding-top: 60px;
 
+}
+
+.plays{
+    display: flex;
+flex-direction: row;
+object-fit: cover;
+width: 800px;
+height: 300px;
+margin-top: 10px;
+padding-right: 20px;
+}
+
+.image{
+    display: flex;
+    height: 300px;
+    width: 200px;
+    object-fit: cover;
 }
