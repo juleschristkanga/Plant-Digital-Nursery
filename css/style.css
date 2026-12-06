@@ -1,3 +1,5 @@
+
+
 .logo {
     display: flex;
     height: 50px;
@@ -302,4 +304,63 @@ body[data-taille="-1"]{
 .bouton[aria-pressed="true"] {
   color: #fff;
    background-color:rgb(222, 60, 20);
+}
+/* Pour tablettes et petits ordinateurs*/
+@media screen and (max-width: 992px){
+    .container{
+        width: 90%;
+    }
+    h1{
+        font-size: 2.2rem;
+    } 
+}
+
+/* Tablettes*/
+@media screen and (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+    }
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+    .container{
+        flex-direction: column;
+    }
+    h1{
+        font-size: 1.9rem;
+    }
+    h2{
+        font-size: 1.5rem;
+    }
+}
+
+/*Téléphones*/
+@media screen and (max-width: 480px){
+    body{
+        font-size: 14px;
+    }
+    .container{
+        width: 95%;
+    }
+    h1{
+        font-size: 1.6rem;
+    }
+
+    h2{
+        font-size: 1.3rem;
+    }
+
+    p{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    button{
+        width: 100%;
+    }
+    img{
+        width: 100%;
+        height: auto;
+    }
 }
