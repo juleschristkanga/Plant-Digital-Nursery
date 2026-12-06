@@ -2,7 +2,7 @@ const boutonDiminuer = document.querySelector("#bouton-diminuer");
 const boutonAgrandir = document.querySelector("#bouton-agrandir");
 
 let niveauTaille = 0;
-  function AppliquerTaille (){
+  function AppliquerTaille () {
     document.body.dataset.taille = niveauTaille ;
   }
 

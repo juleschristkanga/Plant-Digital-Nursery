@@ -254,6 +254,23 @@ padding-right: 20px;
     padding-left: 400px;
     padding-right: 50px;
 }
+/*Agrandir texte */
+
+body{
+    font: size 16px;
+}
+body[data-taille="1"]{
+    font-size: 18px;
+}
+
+body[data-taille="2"]{
+    font-size: 20px;
+}
+
+/*Diminuer texte*/
+body[data-taille="-1"]{
+    font-size: 14px;
+}
 
 /* ===== BOUTONS ===== */
 .bouton {
