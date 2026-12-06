@@ -246,3 +246,11 @@ padding-right: 20px;
     width: 200px;
     object-fit: cover;
 }
+
+.alignement{
+    display: flex;
+    object-fit: cover;
+    align-items: end;
+    padding-left: 400px;
+    padding-right: 50px;
+}
